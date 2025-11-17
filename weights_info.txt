@@ -1,0 +1,7 @@
+Format: signed 16-bit two's complement, Q2.13 (scale = 8192)
+Ordering: W1_row0 (w00,w01,b0), W1_row1 (w10,w11,b1), W2 (w0,w1,b)
+
+Float weights:
+W1[0] = 2.496955, 2.498804, -1.112972
+W1[1] = 1.780425, 1.780879, -2.732516
+W2 = 3.732785, -3.999878, -1.729625
